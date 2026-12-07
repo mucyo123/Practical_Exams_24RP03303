@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PrintPress Studio Signature Palette: Forest Emerald, Warm Paper & Burnt Copper -->
+    <color name="primary_navy">#063B2C</color>
+    <color name="primary_navy_dark">#03231A</color>
+    <color name="primary_blue">#0B4F3C</color>
+    <color name="accent_teal">#0F766E</color>
+    <color name="accent_teal_dark">#0B4F3C</color>
+    <color name="accent_teal_soft">#D1FAE5</color>
+    <color name="accent_copper">#C2410C</color>
+    <color name="accent_copper_soft">#FFEDD5</color>
+    <color name="accent_gold">#D97706</color>
+    <color name="accent_indigo">#1E40AF</color>
+    <color name="accent_indigo_soft">#DBEAFE</color>
+
+    <color name="bg_canvas">#FAF7F2</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_subtle">#F5F0E6</color>
+    <color name="border_subtle">#E6DFD3</color>
+
+    <color name="text_primary">#141E1B</color>
+    <color name="text_secondary">#4A5550</color>
+    <color name="text_muted">#717C76</color>
+
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_fg">#92400E</color>
+
+    <color name="status_progress_bg">#DBEAFE</color>
+    <color name="status_progress_fg">#1E40AF</color>
+
+    <color name="status_ready_bg">#D1FAE5</color>
+    <color name="status_ready_fg">#065F46</color>
+
+    <color name="status_cancelled_bg">#FEE2E2</color>
+    <color name="status_cancelled_fg">#991B1B</color>
+
+    <color name="error_red">#B91C1C</color>
+    <color name="error_bg">#FEF2F2</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

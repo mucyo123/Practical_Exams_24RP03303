@@ -1,0 +1,28 @@
+Campus Print Centre (24RP03303_Practical_Exam) - Assessor Credentials & Requirements
+==================================================================================
+
+Hosted API Base URL
+-------------------
+http://campusprint24rp03303.atwebpages.com
+
+Preconfigured Test Accounts (MySQL USERS Table)
+-----------------------------------------------
+1. Staff Requester
+   Full Name : Alice Mukamana
+   Username  : staff1
+   Password  : Staff@2026
+   Role      : staff_requester
+
+2. Print Operator
+   Full Name : Jean Bosco Niyonsenga
+   Username  : operator1
+   Password  : PrintOp@2026
+   Role      : print_operator
+
+Deliverables Included in Project
+--------------------------------
+- Android Studio Project (Java + XML) : app/
+- PHP REST API Source                 : backend/
+- MySQL Schema & Seed Export          : backend/database.sql
+- Installable APK                     : deliverables/CampusPrintHub-24RP03303.apk (and app/build/outputs/apk/debug/app-debug.apk)
+- Project Documentation               : README.md
